@@ -19,6 +19,7 @@ func init() {
 }
 
 func TestClientGetToken(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	c, err := browser.NewClient(MasterServer)
@@ -57,6 +58,7 @@ func TestClientGetToken(t *testing.T) {
 }
 
 func TestClientGetServerCount(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	c, err := browser.NewClient(MasterServer)
@@ -79,6 +81,7 @@ func TestClientGetServerCount(t *testing.T) {
 }
 
 func TestClientGetServerAddresses(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	c, err := browser.NewClient(MasterServer)
@@ -107,6 +110,7 @@ func TestClientGetServerAddresses(t *testing.T) {
 }
 
 func TestClientGetServerInfo(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	c, err := browser.NewClient(SimplyzCatch)
@@ -128,6 +132,7 @@ func TestClientGetServerInfo(t *testing.T) {
 }
 
 func TestGetSingleMasterServer(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	client, err := browser.NewClient(MasterServer)

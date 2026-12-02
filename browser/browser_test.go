@@ -9,6 +9,7 @@ import (
 )
 
 func TestGetServerAddresses(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	start := time.Now()
@@ -19,6 +20,7 @@ func TestGetServerAddresses(t *testing.T) {
 }
 
 func TestGetServerInfos(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	start := time.Now()
@@ -29,6 +31,7 @@ func TestGetServerInfos(t *testing.T) {
 }
 
 func TestServerInfoOfSingleServer(t *testing.T) {
+	requireLiveTeeworlds(t)
 	t.Parallel()
 
 	start := time.Now()

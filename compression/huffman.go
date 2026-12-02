@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/jxsl13/twapi/protocol"
+	"github.com/jxsl13/twapi/v2/protocol"
 )
 
 const (

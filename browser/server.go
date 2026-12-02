@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/jxsl13/twapi/compression"
+	"github.com/jxsl13/twapi/v2/compression"
 )
 
 // ServerInfo contains the server's general information

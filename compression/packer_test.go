@@ -5,7 +5,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/jxsl13/twapi/internal/testutils/require"
+	"github.com/jxsl13/twapi/v2/internal/testutils/require"
 )
 
 func TestReset(t *testing.T) {

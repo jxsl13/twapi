@@ -1,6 +1,6 @@
 package compression
 
-import "github.com/jxsl13/twapi/protocol"
+import "github.com/jxsl13/twapi/v2/protocol"
 
 type MsgPacker struct {
 	Packer

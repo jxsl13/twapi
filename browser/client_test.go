@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jxsl13/twapi/browser"
+	"github.com/jxsl13/twapi/v2/browser"
 )
 
 var (

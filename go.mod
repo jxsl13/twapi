@@ -1,4 +1,4 @@
-module github.com/jxsl13/twapi
+module github.com/jxsl13/twapi/v2
 
 go 1.25.13
 

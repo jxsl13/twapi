@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/jxsl13/twapi/browser"
-	"github.com/jxsl13/twapi/internal/testutils/require"
+	"github.com/jxsl13/twapi/v2/browser"
+	"github.com/jxsl13/twapi/v2/internal/testutils/require"
 )
 
 func TestGetServerAddresses(t *testing.T) {

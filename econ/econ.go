@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/jxsl13/twapi/internal"
+	"github.com/jxsl13/twapi/v2/internal"
 	"github.com/reiver/go-telnet"
 )
 
